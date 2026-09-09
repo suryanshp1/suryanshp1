@@ -72,12 +72,6 @@
 ---
 
 <div align="center">
-  <a href="https://github.com/suryanshp1">
-    <img src="https://github-readme-stats.vercel.app/api?username=suryanshp1&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  </a>
-</div>
-
-<div align="center">
   <br/>
   <i>Writing code that writes code, and building systems that scale.</i>
 </div>
