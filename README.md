@@ -30,7 +30,7 @@
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square) ![Celery](https://img.shields.io/badge/celery-%2337814A.svg?style=flat-square&logo=celery&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
 
 **Frontend:**  
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=flat-square&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=flat-square&logo=astro&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-black?style=flat-square&logo=three.js&logoColor=white)
 
 **AI & Data:**  
 ![LangChain](https://img.shields.io/badge/LangChain-FFFFFF?style=flat-square&logo=langchain&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=flat-square&logo=elasticsearch) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white)
@@ -51,6 +51,9 @@
 
 ### 🔬 Featured Projects
 
+* **[Attack Surface Analyzer (Surfacer)](https://github.com/suryanshp1/Attack-surface-Analyzer):** Self-hosted external attack surface monitoring application discovering assets, open ports, web endpoints, and exposed configurations with durable scan checkpoints and MCP tools. *(Go, Docker, Node.js, PostgreSQL, MinIO, MCP)*
+* **[Sentinel Threat Intelligence](https://github.com/suryanshp1/Threat-Intel):** High-performance vulnerability intelligence workspace unifying CVE/EPSS scoring, MITRE ATT&CK adversary tactics, CycloneDX/SPDX SBOM analysis, and OpenVEX remediation. *(Rust, Axum, React, TypeScript, PostgreSQL, Valkey, MCP)*
+* **[Autonomous AI 3D Game](https://github.com/suryanshp1/ai-autonomous-flappy-bird):** Cyberpunk 3D game powered by a sub-40ms System 1 AI autopilot (ModernBERT), deterministic Control Barrier Function (CBF) kinematic envelope, and headless Blender MCP 3D asset pipeline. *(Three.js, NestJS, Python, ModernBERT, WebSockets, Blender MCP)*
 * **[Automated PR Reviewer](https://github.com/suryanshp1/automated-pr-reviewer-ci-agent):** AI agent for automated code reviews integrated into CI/CD pipelines. *(Python, CrewAI, GitHub Actions, FastAPI)*
 * **[Play Store Trend Agent](https://github.com/suryanshp1/play-store-review-trend-agent):** Agentic analysis of Play Store reviews with semantic deduplication and trend tracking. *(Python, FastAPI, pgvector, Streamlit)*
 * **[Advanced Coding CLI](https://github.com/suryanshp1/advance-coding-cli-agent):** Terminal-based AI coding assistant with Model Context Protocol (MCP) support and interactive TUI. *(Python, MCP, LLM)*
