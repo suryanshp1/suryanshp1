@@ -51,6 +51,7 @@
 
 ### 🔬 Featured Projects
 
+* **[Slipstream](https://github.com/suryanshp1/SlipStream-app):** Native Apple Silicon BitTorrent client built with a pure-Rust engine, Zero-Leak Smart VPN Sentinel (`IP_BOUND_IF` / `SCDynamicStore`), DH+RC4 MSE/PE encryption, instant HTTP 206 streaming to IINA/VLC, and built-in Torznab/Cardigann search with qBittorrent Web API v2 sync ([Download](https://slipstream.owlutil.com/)). *(Rust, Tauri v2, Svelte 5, TypeScript, macOS)*
 * **[Attack Surface Analyzer (Surfacer)](https://github.com/suryanshp1/Attack-surface-Analyzer):** Self-hosted external attack surface monitoring application discovering assets, open ports, web endpoints, and exposed configurations with durable scan checkpoints and MCP tools. *(Go, Docker, Node.js, PostgreSQL, MinIO, MCP)*
 * **[Sentinel Threat Intelligence](https://github.com/suryanshp1/Threat-Intel):** High-performance vulnerability intelligence workspace unifying CVE/EPSS scoring, MITRE ATT&CK adversary tactics, CycloneDX/SPDX SBOM analysis, and OpenVEX remediation. *(Rust, Axum, React, TypeScript, PostgreSQL, Valkey, MCP)*
 * **[Autonomous AI 3D Game](https://github.com/suryanshp1/ai-autonomous-flappy-bird):** Cyberpunk 3D game powered by a sub-40ms System 1 AI autopilot (ModernBERT), deterministic Control Barrier Function (CBF) kinematic envelope, and headless Blender MCP 3D asset pipeline. *(Three.js, NestJS, Python, ModernBERT, WebSockets, Blender MCP)*
