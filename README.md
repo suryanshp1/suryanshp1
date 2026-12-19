@@ -51,6 +51,7 @@
 
 ### 🔬 Featured Projects
 
+* **[DiskForge](https://github.com/suryanshp1/DiskForge-app):** APFS-honest, Trash-first, offline-first macOS storage intelligence and developer reclamation platform with syscall-level `getattrlistbulk()` accounting, four-tier risk framing, process-aware guards, multi-runtime container & AI model cleanup, and a native Menu Bar HUD ([Download](https://diskforge.owlutil.com/)). *(Go, Rust, Tauri v2, Svelte 5, TypeScript, SQLite, macOS)*
 * **[Slipstream](https://github.com/suryanshp1/SlipStream-app):** Native Apple Silicon BitTorrent client built with a pure-Rust engine, Zero-Leak Smart VPN Sentinel (`IP_BOUND_IF` / `SCDynamicStore`), DH+RC4 MSE/PE encryption, instant HTTP 206 streaming to IINA/VLC, and built-in Torznab/Cardigann search with qBittorrent Web API v2 sync ([Download](https://slipstream.owlutil.com/)). *(Rust, Tauri v2, Svelte 5, TypeScript, macOS)*
 * **[Attack Surface Analyzer (Surfacer)](https://github.com/suryanshp1/Attack-surface-Analyzer):** Self-hosted external attack surface monitoring application discovering assets, open ports, web endpoints, and exposed configurations with durable scan checkpoints and MCP tools. *(Go, Docker, Node.js, PostgreSQL, MinIO, MCP)*
 * **[Sentinel Threat Intelligence](https://github.com/suryanshp1/Threat-Intel):** High-performance vulnerability intelligence workspace unifying CVE/EPSS scoring, MITRE ATT&CK adversary tactics, CycloneDX/SPDX SBOM analysis, and OpenVEX remediation. *(Rust, Axum, React, TypeScript, PostgreSQL, Valkey, MCP)*
